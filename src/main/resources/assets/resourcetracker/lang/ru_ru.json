@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "Заменить предмет",
   "gui.resourcetracker.item_picker.current": "Сейчас: %s",
   "gui.resourcetracker.item_picker.quantity": "%s шт.",
-  "gui.resourcetracker.item_picker.immediate_hint": "Выбор сразу заменяет предмет."
+  "gui.resourcetracker.item_picker.immediate_hint": "Выбор сразу заменяет предмет.",
+  "gui.resourcetracker.chest.count": "Учитывать",
+  "gui.resourcetracker.chest.counted": "Учитывается ✔"
 }

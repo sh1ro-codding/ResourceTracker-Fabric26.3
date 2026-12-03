@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "Replace item",
   "gui.resourcetracker.item_picker.current": "Current: %s",
   "gui.resourcetracker.item_picker.quantity": "%s items",
-  "gui.resourcetracker.item_picker.immediate_hint": "Selecting an item replaces it immediately."
+  "gui.resourcetracker.item_picker.immediate_hint": "Selecting an item replaces it immediately.",
+  "gui.resourcetracker.chest.count": "Count this",
+  "gui.resourcetracker.chest.counted": "Counted ✔"
 }

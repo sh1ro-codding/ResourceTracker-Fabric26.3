@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "বস্তু বদলান",
   "gui.resourcetracker.item_picker.current": "চলতি: %s",
   "gui.resourcetracker.item_picker.quantity": "%s বস্তু",
-  "gui.resourcetracker.item_picker.immediate_hint": "বস্তু বাছলেই সঙ্গে সঙ্গে বদলে যাবে।"
+  "gui.resourcetracker.item_picker.immediate_hint": "বস্তু বাছলেই সঙ্গে সঙ্গে বদলে যাবে।",
+  "gui.resourcetracker.chest.count": "Count this",
+  "gui.resourcetracker.chest.counted": "Counted ✔"
 }

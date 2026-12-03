@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "वस्तु बदलें",
   "gui.resourcetracker.item_picker.current": "वर्तमान: %s",
   "gui.resourcetracker.item_picker.quantity": "%s वस्तुएँ",
-  "gui.resourcetracker.item_picker.immediate_hint": "वस्तु चुनते ही वह तुरंत बदल जाती है।"
+  "gui.resourcetracker.item_picker.immediate_hint": "वस्तु चुनते ही वह तुरंत बदल जाती है।",
+  "gui.resourcetracker.chest.count": "Count this",
+  "gui.resourcetracker.chest.counted": "Counted ✔"
 }

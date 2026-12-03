@@ -87,6 +87,7 @@ public class ResourceTrackerClient implements ClientModInitializer {
         CraftingRuntime.initialize();
         QuickAddController.initialize();
         AreaSelectionController.initialize();
+        ChestTracker.initialize();
         ClientLifecycleEvents.CLIENT_STOPPING.register(client -> TrackerConfig.save());
 
         // Register keybindings — via VersionCompat for cross-version support

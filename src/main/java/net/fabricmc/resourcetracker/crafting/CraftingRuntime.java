@@ -27,6 +27,8 @@ public final class CraftingRuntime {
     private static final Map<TrackerConfig.TrackingList, Cached> PLANS = new IdentityHashMap<>();
     private static InventorySnapshot previous;
     private static boolean invalidated = true;
+    /** Stock held outside the inventory, set by profiles that remember containers. */
+    public static java.util.function.Supplier<Map<String, Long>> extraStock = Map::of;
 
     private CraftingRuntime() { }
 
@@ -70,6 +72,7 @@ public final class CraftingRuntime {
         Map<String, Long> stock = new HashMap<>();
         InventoryUtils.countAllItems(player).forEach((item, count) ->
                 stock.put(VersionCompat.getItemId(item), (long) count));
+        extraStock.get().forEach((item, count) -> stock.merge(item, count, Long::sum));
         InventorySnapshot snapshot = new InventorySnapshot(stock);
         boolean inventoryChanged = !snapshot.equals(previous);
         Set<String> changedItems = inventoryChanged

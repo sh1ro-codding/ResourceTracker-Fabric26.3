@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "Sustituir objeto",
   "gui.resourcetracker.item_picker.current": "Actual: %s",
   "gui.resourcetracker.item_picker.quantity": "%s objetos",
-  "gui.resourcetracker.item_picker.immediate_hint": "Al seleccionar un objeto, se sustituye de inmediato."
+  "gui.resourcetracker.item_picker.immediate_hint": "Al seleccionar un objeto, se sustituye de inmediato.",
+  "gui.resourcetracker.chest.count": "Count this",
+  "gui.resourcetracker.chest.counted": "Counted ✔"
 }

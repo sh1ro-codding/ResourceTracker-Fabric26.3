@@ -37,6 +37,13 @@ public class InventoryUtils {
         return counts;
     }
 
+    /** Counts any stacks, including what shulker boxes and bundles inside them hold. */
+    public static Map<Item, Integer> countStacks(Iterable<ItemStack> stacks) {
+        Map<Item, Integer> counts = new HashMap<>();
+        for (ItemStack stack : stacks) addRecursiveCounts(stack, null, counts, 0);
+        return counts;
+    }
+
     private static void addRecursiveCounts(ItemStack stack, Set<Item> targetItems, Map<Item, Integer> counts, int depth) {
         if (stack == null || stack.isEmpty()) return;
 

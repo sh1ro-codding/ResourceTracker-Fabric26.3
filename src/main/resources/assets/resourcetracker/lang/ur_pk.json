@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "شے بدلیں",
   "gui.resourcetracker.item_picker.current": "موجودہ: %s",
   "gui.resourcetracker.item_picker.quantity": "%s اشیا",
-  "gui.resourcetracker.item_picker.immediate_hint": "شے منتخب کرتے ہی تبدیل ہو جاتی ہے۔"
+  "gui.resourcetracker.item_picker.immediate_hint": "شے منتخب کرتے ہی تبدیل ہو جاتی ہے۔",
+  "gui.resourcetracker.chest.count": "Count this",
+  "gui.resourcetracker.chest.counted": "Counted ✔"
 }

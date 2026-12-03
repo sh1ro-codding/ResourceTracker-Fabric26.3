@@ -435,5 +435,7 @@
   "gui.resourcetracker.item_picker.title": "Ganti barang",
   "gui.resourcetracker.item_picker.current": "Saat ini: %s",
   "gui.resourcetracker.item_picker.quantity": "%s barang",
-  "gui.resourcetracker.item_picker.immediate_hint": "Memilih barang langsung menggantinya."
+  "gui.resourcetracker.item_picker.immediate_hint": "Memilih barang langsung menggantinya.",
+  "gui.resourcetracker.chest.count": "Count this",
+  "gui.resourcetracker.chest.counted": "Counted ✔"
 }
