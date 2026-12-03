@@ -32,6 +32,8 @@ public final class RegressionSuite {
         net.fabricmc.resourcetracker.config.DraftHistoryRegression.main(new String[0]);
         AreaSelectionRegression.main(new String[0]);
         net.fabricmc.resourcetracker.inventory.ChestStoreRegression.main(new String[0]);
+        // ChestTracker reads this field by name, which the compiler cannot check.
+        net.minecraft.world.level.biome.BiomeManager.class.getDeclaredField("biomeZoomSeed");
         System.out.println("ResourceTracker regression suite passed");
     }
 
