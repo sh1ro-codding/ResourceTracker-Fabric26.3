@@ -191,7 +191,22 @@ public final class RecipeIndex {
                 diagnostics.add("Invalid recipe " + entry.getKey() + ": " + exception.getMessage());
             }
         }
+        addConcreteHardening(recipes);
         return new RecipeIndex(recipes, diagnostics);
+    }
+
+    /** Powder turns into concrete in water, so vanilla ships no recipe for it. */
+    private static void addConcreteHardening(Map<String, List<Recipe>> recipes) {
+        for (String color : List.of("white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
+                "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black")) {
+            String output = "minecraft:" + color + "_concrete";
+            String powder = output + "_powder";
+            // Only where the powder itself is craftable, so partial indexes stay unchanged.
+            if (!recipes.containsKey(powder)) continue;
+            String id = "resourcetracker:" + color + "_concrete";
+            recipes.computeIfAbsent(output, ignored -> new ArrayList<>()).add(new Recipe(id, output, 1,
+                    "crafting_shapeless", List.of(new Ingredient(id + "#0", List.of(powder), 1))));
+        }
     }
 
     private static Recipe parseRecipe(String id, JsonObject json, Map<String, JsonObject> tags,

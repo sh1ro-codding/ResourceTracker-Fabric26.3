@@ -16,6 +16,7 @@ public final class CraftingRegression {
 
     public static void main(String[] args) throws Exception {
         PlannerRoutingRegression.main(new String[0]);
+        ConcreteRegression.main(new String[0]);
         Map<String, String> resources = new LinkedHashMap<>();
         resources.put("data/minecraft/tags/item/oak_logs.json", "{\"values\":[\"minecraft:oak_log\",\"minecraft:oak_wood\"]}");
         resources.put("data/minecraft/tags/item/planks.json", "{\"values\":[\"minecraft:oak_planks\",\"minecraft:birch_planks\",\"minecraft:spruce_planks\"]}");
