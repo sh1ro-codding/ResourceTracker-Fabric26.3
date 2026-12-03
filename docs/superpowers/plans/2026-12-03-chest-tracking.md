@@ -8,7 +8,7 @@
 Client only. No double counting. Containers are not counted until marked. Existing lists must survive.
 
 ## Review Focus
-Corrupt chest file; double chest counted once; same key re-saved replaces, not adds; same coordinates on another server or dimension; broken chest forgotten.
+Corrupt chest file; double chest counted once; same key re-saved replaces, not adds; same coordinates on another server or dimension; different seed hash behind one proxy address; nothing forgotten just because the block is absent.
 
 ## Tasks
 - [x] 1. Concrete rule: `RecipeIndex.fromJson` adds `<color>_concrete` from 1 `<color>_concrete_powder`, 16 colors. Test: 12000 black concrete gives 6000 sand, 6000 gravel, 1500 black dye.

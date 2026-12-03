@@ -16,6 +16,8 @@ public final class ChestStoreRegression {
         store.put("the_nether 1,2,3", Map.of("minecraft:sand", 5L));
         check(store.totals().equals(Map.of("minecraft:sand", 15L)), "re-save replaces, dimensions add");
         store.save(file);
+        check(!ChestStore.key(1, "overworld", 1, 2, 3).equals(ChestStore.key(2, "overworld", 1, 2, 3)),
+                "same position on another server behind the proxy");
         check(ChestStore.load(file).totals().equals(store.totals()), "round trip");
 
         store.remove("the_nether 1,2,3");

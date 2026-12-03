@@ -17,7 +17,13 @@ public final class ChestStore {
     private static final Gson GSON = new Gson();
     private final Map<String, Map<String, Long>> chests = new TreeMap<>();
 
-    /** Replaces the snapshot; the key identifies dimension and position. */
+    /** Servers behind one proxy share an address, so the world's hashed seed tells them apart. */
+    // shortcut: worlds cloned with one seed still collide, add a manual world label if a real network does that.
+    public static String key(long seedHash, String dimension, int x, int y, int z) {
+        return seedHash + " " + dimension + " " + x + "," + y + "," + z;
+    }
+
+    /** Replaces the snapshot of one container. */
     public void put(String key, Map<String, Long> contents) {
         chests.put(key, Map.copyOf(contents));
     }
